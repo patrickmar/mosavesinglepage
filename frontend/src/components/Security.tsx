@@ -53,7 +53,7 @@ export function Security() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-purple-50 px-4 py-2 rounded-full mb-6">
             <Shield size={16} style={{ color: 'var(--mosave-purple)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Security & Trust</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>Security & Trust</span>
           </div>
 
           {/* Hero Shield Icon */}
@@ -63,9 +63,9 @@ export function Security() {
               <div 
                 className="absolute inset-0 rounded-full animate-pulse"
                 style={{ 
-                  background: `radial-gradient(circle, var(--mosave-purple) 0%, transparent 70%)`,
+                  background: '#230871',
                   filter: 'blur(20px)',
-                  transform: 'scale(1.5)'
+                  transform: 'scale(1.0)'
                 }}
               ></div>
               
@@ -94,7 +94,8 @@ export function Security() {
           >
             Your Savings are{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               Safe & Secure
             </span>
@@ -116,7 +117,7 @@ export function Security() {
               >
                 <div className="flex items-start gap-6">
                   <div 
-                    className="flex-shrink-0 w-16 h-16 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
+                    className="shrink-0 w-16 h-16 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
                     style={{ 
                       background: `linear-gradient(135deg, ${feature.color}20 0%, ${feature.color}10 100%)`
                     }}
@@ -141,7 +142,7 @@ export function Security() {
         <div 
           className="max-w-4xl mx-auto p-8 rounded-2xl"
           style={{ 
-            background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`
+            background: '#230871'
           }}
         >
           <div className="text-center mb-8">
@@ -174,7 +175,7 @@ export function Security() {
 
         {/* Additional Trust Message */}
         <div className="text-center mt-12">
-          <p className="text-lg" style={{ color: 'var(--mosave-neutral-700)' }}>
+          <p className="text-lg" style={{ color: '#230871' }}>
             Have questions about our security?{' '}
             <a href="/login" className="font-semibold hover:underline" style={{ color: 'var(--mosave-purple)' }}>
               Contact our support team

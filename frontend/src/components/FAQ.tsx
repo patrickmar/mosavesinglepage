@@ -61,7 +61,7 @@ export function FAQ() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full mb-6 shadow-sm">
             <HelpCircle size={16} style={{ color: 'var(--mosave-cyan)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Got Questions?</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>Got Questions?</span>
           </div>
 
           <h2 
@@ -70,7 +70,8 @@ export function FAQ() {
           >
             Frequently Asked{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               Questions
             </span>
@@ -98,7 +99,7 @@ export function FAQ() {
                   </h3>
                   <ChevronDown 
                     size={24} 
-                    className={`flex-shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
+                    className={`shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
                     style={{ color: 'var(--mosave-purple)' }}
                   />
                 </button>
@@ -128,7 +129,7 @@ export function FAQ() {
             href="/help"
             className="inline-flex items-center px-6 py-3 rounded-lg text-white transition-all hover:scale-105 shadow-md font-medium"
             style={{ 
-              background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`
+              background: '#230871'
             }}
           >
             Visit Help Center

@@ -41,7 +41,7 @@ export function Terms() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full mb-6 shadow-sm">
             <FileText size={16} style={{ color: 'var(--mosave-cyan)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Legal Information</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>Legal Information</span>
           </div>
 
           <h2 
@@ -50,7 +50,8 @@ export function Terms() {
           >
             Terms of{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               Service
             </span>
@@ -63,7 +64,7 @@ export function Terms() {
         {/* Introduction */}
         <div className="mb-12 p-6 rounded-2xl bg-white shadow-sm">
           <p className="leading-relaxed" style={{ color: 'var(--mosave-neutral-700)' }}>
-            Welcome to MoSave! These Terms of Service ("Terms") govern your use of the MoSave platform and services. 
+            Welcome to MoSave! These Terms of Service (&quot;Terms&quot;) govern your use of the MoSave platform and services. 
             By creating an account or using our platform, you agree to be bound by these terms. 
             Please read them carefully before using our services.
           </p>
@@ -80,7 +81,7 @@ export function Terms() {
               >
                 <div className="flex items-start gap-4">
                   <div 
-                    className="flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
+                    className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
                     style={{ 
                       background: `linear-gradient(135deg, var(--mosave-cyan)20 0%, var(--mosave-cyan)10 100%)`
                     }}
@@ -108,7 +109,7 @@ export function Terms() {
               Limitation of Liability
             </h3>
             <p className="leading-relaxed" style={{ color: 'var(--mosave-neutral-700)' }}>
-              MoSave provides the platform "as is" and makes no warranties about the completeness, reliability, or accuracy of the services. 
+              MoSave provides the platform &quot;as is&quot; and makes no warranties about the completeness, reliability, or accuracy of the services. 
               We are not liable for any losses arising from your use of the platform, disputes between cooperative members, or third-party actions.
             </p>
           </div>
@@ -142,7 +143,7 @@ export function Terms() {
             href="mailto:legal@mosave.ng"
             className="inline-flex items-center px-6 py-3 rounded-lg text-white transition-all hover:scale-105 shadow-md font-medium"
             style={{ 
-              background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`
+              background: '#230871'
             }}
           >
             Contact Legal Team

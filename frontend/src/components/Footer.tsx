@@ -15,7 +15,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRouter, usePathname } from "next/navigation";
 
-import logoImage from "@/public/logo.png";
+import logoImage from "@/public/logo2.png";
 
 export function Footer() {
   const router = useRouter();
@@ -56,7 +56,9 @@ export function Footer() {
                   src={logoImage}
                   alt="MoSave by MoLoyal"
                   height={40}
-                  className="invert"
+                  width={170}
+                  priority
+                  // className="invert"
                 />
               </div>
 

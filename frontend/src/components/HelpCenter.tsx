@@ -39,7 +39,7 @@ export function HelpCenter() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-purple-50 px-4 py-2 rounded-full mb-6">
             <HelpCircle size={16} style={{ color: 'var(--mosave-purple)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>We're Here to Help</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>We&apos;re Here to Help</span>
           </div>
 
           <h2 
@@ -48,7 +48,8 @@ export function HelpCenter() {
           >
             Help{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               Center
             </span>

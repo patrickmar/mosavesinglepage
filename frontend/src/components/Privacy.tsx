@@ -41,7 +41,7 @@ export function Privacy() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-purple-50 px-4 py-2 rounded-full mb-6">
             <Shield size={16} style={{ color: 'var(--mosave-purple)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Your Privacy Matters</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>Your Privacy Matters</span>
           </div>
 
           <h2 
@@ -50,7 +50,8 @@ export function Privacy() {
           >
             Privacy{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               Policy
             </span>
@@ -80,7 +81,7 @@ export function Privacy() {
               >
                 <div className="flex items-start gap-4">
                   <div 
-                    className="flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
+                    className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
                     style={{ 
                       background: `linear-gradient(135deg, var(--mosave-purple)20 0%, var(--mosave-purple)10 100%)`
                     }}
@@ -105,7 +106,7 @@ export function Privacy() {
         <div 
           className="mt-12 p-8 rounded-2xl text-center"
           style={{ 
-            background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`
+            background: '#230871'
           }}
         >
           <h3 className="text-2xl font-semibold text-white mb-3">
@@ -117,7 +118,7 @@ export function Privacy() {
           <a
             href="mailto:privacy@mosave.ng"
             className="inline-flex items-center px-6 py-3 bg-white rounded-lg transition-all hover:scale-105 shadow-lg font-medium"
-            style={{ color: 'var(--mosave-purple)' }}
+            style={{ color: '#230871' }}
           >
             Contact Privacy Team
           </a>

@@ -15,7 +15,7 @@ export function About() {
           <div>
             <div className="inline-flex items-center gap-2 bg-purple-50 px-4 py-2 rounded-full mb-6">
               <Heart size={16} style={{ color: 'var(--mosave-purple)' }} />
-              <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Our Story</span>
+              <span className="text-sm font-medium" style={{ color: '#230871' }}>Our Story</span>
             </div>
 
             <h2 
@@ -24,7 +24,8 @@ export function About() {
             >
               What is{' '}
               <span 
-                className="bg-gradient-to-r from-purple-700 via-purple-600 to-indigo-600 bg-clip-text text-transparent"
+                className="bg-clip-text text-transparent"
+                style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
               >
                 MoSave
               </span>?
@@ -36,7 +37,7 @@ export function About() {
               </p>
               
               <p>
-                Whether you're saving alone, running a cooperative society, or managing a traditional savings group <em>(ajo, esusu, adashi)</em>, MoSave gives you the tools to collect contributions, track balances, and keep clear records—all in one secure online platform.
+                Whether you&apos;re saving alone, running a cooperative society, or managing a traditional savings group <em>(ajo, esusu, adashi)</em>, MoSave gives you the tools to collect contributions, track balances, and keep clear records—all in one secure online platform.
               </p>
             </div>
 
@@ -44,11 +45,11 @@ export function About() {
             <div 
               className="p-6 rounded-2xl relative overflow-hidden"
               style={{ 
-                background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`
+                background: '#230871'
               }}
             >
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center">
+                <div className="shrink-0 w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center">
                   <Target size={24} className="text-white" />
                 </div>
                 <div>
@@ -71,7 +72,7 @@ export function About() {
                 className="w-full h-auto"
               />
               {/* Overlay gradient */}
-              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/20 to-transparent"></div>
+              <div className="absolute inset-0 bg-linear-to-t from-purple-900/20 to-transparent"></div>
             </div>
 
             {/* Floating stats card */}
@@ -84,7 +85,7 @@ export function About() {
                   <Zap size={24} style={{ color: 'var(--mosave-cyan)' }} />
                 </div>
                 <div>
-                  <div className="text-2xl font-bold" style={{ color: 'var(--mosave-purple)' }}>10,000+</div>
+                  <div className="text-2xl font-bold" style={{ color: '#230871' }}>10,000+</div>
                   <div className="text-sm" style={{ color: 'var(--mosave-neutral-600)' }}>Active Savers</div>
                 </div>
               </div>

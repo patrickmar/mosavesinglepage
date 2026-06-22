@@ -56,7 +56,7 @@ export function HowItWorks() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full mb-6 shadow-sm">
             <Rocket size={16} style={{ color: 'var(--mosave-cyan)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Simple Process</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>Simple Process</span>
           </div>
 
           <h2 
@@ -65,14 +65,15 @@ export function HowItWorks() {
           >
             How{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               MoSave
             </span>{' '}
             Works
           </h2>
           <p className="text-lg max-w-2xl mx-auto" style={{ color: 'var(--mosave-neutral-700)' }}>
-            Get started in 5 simple steps. From registration to accessing reports, we've made it seamless.
+            Get started in 5 simple steps. From registration to accessing reports, we&apos;ve made it seamless.
           </p>
         </div>
 
@@ -86,7 +87,7 @@ export function HowItWorks() {
               <div key={index} className="relative">
                 <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-12">
                   {/* Icon Circle */}
-                  <div className="flex-shrink-0 relative">
+                  <div className="shrink-0 relative">
                     {/* Outer glow ring */}
                     <div 
                       className="absolute inset-0 rounded-full animate-pulse"
@@ -166,7 +167,7 @@ export function HowItWorks() {
           <div 
             className="inline-block p-8 rounded-2xl max-w-2xl mx-auto"
             style={{ 
-              background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`
+              background: '#230871'
             }}
           >
             <h3 className="text-2xl font-semibold text-white mb-4">

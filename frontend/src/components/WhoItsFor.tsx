@@ -44,7 +44,7 @@ export function WhoItsFor() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-purple-50 px-4 py-2 rounded-full mb-6">
             <Users2 size={16} style={{ color: 'var(--mosave-purple)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>For Everyone</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>For Everyone</span>
           </div>
 
           <h2 
@@ -53,13 +53,14 @@ export function WhoItsFor() {
           >
             Who is{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               MoSave For
             </span>?
           </h2>
           <p className="text-lg max-w-2xl mx-auto" style={{ color: 'var(--mosave-neutral-700)' }}>
-            Whether you're an individual saver or managing a large cooperative, MoSave adapts to your needs.
+            Whether you&#39;re an individual saver or managing a large cooperative, MoSave adapts to your needs.
           </p>
         </div>
 
@@ -74,7 +75,7 @@ export function WhoItsFor() {
               >
                 {/* Gradient background on hover */}
                 <div 
-                  className={`absolute inset-0 bg-gradient-to-br ${audience.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
+                  className={`absolute inset-0 bg-linear-to-br ${audience.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
                 ></div>
 
                 {/* Content */}
@@ -118,7 +119,7 @@ export function WhoItsFor() {
               Built for African Communities
             </h3>
             <p className="text-lg" style={{ color: 'var(--mosave-neutral-700)' }}>
-              MoSave understands the unique savings culture in Nigeria and across Africa. We're here to digitize trust-based savings traditions while maintaining the transparency and accountability you expect.
+              MoSave understands the unique savings culture in Nigeria and across Africa. We&#39;re here to digitize trust-based savings traditions while maintaining the transparency and accountability you expect.
             </p>
           </div>
         </div>

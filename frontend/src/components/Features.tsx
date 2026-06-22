@@ -69,7 +69,7 @@ export function Features() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full mb-6 shadow-sm">
             <Sparkles size={16} style={{ color: 'var(--mosave-cyan)' }} />
-            <span className="text-sm font-medium" style={{ color: 'var(--mosave-purple)' }}>Powerful Features</span>
+            <span className="text-sm font-medium" style={{ color: '#230871' }}>Powerful Features</span>
           </div>
 
           <h2 
@@ -78,7 +78,8 @@ export function Features() {
           >
             Everything You Need to{' '}
             <span 
-              className="bg-gradient-to-r from-purple-700 via-purple-600 to-cyan-500 bg-clip-text text-transparent"
+              className="bg-clip-text text-transparent"
+              style={{ backgroundImage: 'linear-gradient(to right, #230871, #3D2DB8, #230871)' }}
             >
               Save Smarter
             </span>
@@ -133,7 +134,7 @@ export function Features() {
             href="/register"
             className="inline-flex items-center px-8 py-4 rounded-xl text-white transition-all hover:scale-105 shadow-lg font-medium"
             style={{ 
-              background: `linear-gradient(135deg, var(--mosave-purple) 0%, var(--mosave-indigo) 100%)`,
+              background: '#230871',
               boxShadow: '0 10px 25px -5px rgba(91, 33, 182, 0.4)'
             }}
           >

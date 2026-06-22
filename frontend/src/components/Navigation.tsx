@@ -57,6 +57,7 @@ export function Navigation() {
                 src={logoImage}
                 alt="MoSave by MoLoyal"
                 height={40}
+                width={170}
                 priority
               />
             </button>
@@ -88,7 +89,7 @@ export function Navigation() {
               href="/register"
               className="px-6 py-2.5 rounded-lg text-white font-medium shadow-md"
               style={{
-                backgroundColor: "var(--mosave-purple)",
+                backgroundColor: "#230871",
               }}
             >
               Register
@@ -129,7 +130,7 @@ export function Navigation() {
                 <Link
                   href="/register"
                   className="px-4 py-2 rounded-lg text-white text-center font-medium"
-                  style={{ backgroundColor: "var(--mosave-purple)" }}
+                  style={{ backgroundColor: "#230871" }}
                 >
                   Register
                 </Link>
