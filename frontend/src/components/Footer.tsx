@@ -6,8 +6,8 @@ import {
   MapPin,
   Facebook,
   Twitter,
-  Linkedin,
   Instagram,
+  Linkedin,
   ArrowRight,
 } from "lucide-react";
 
@@ -15,7 +15,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRouter, usePathname } from "next/navigation";
 
-import logoImage from "@/public/logo2.png";
+import logoImage from "@/public/logo-footer.png";
 
 export function Footer() {
   const router = useRouter();
@@ -70,17 +70,23 @@ export function Footer() {
 
               {/* Social Icons */}
               <div className="flex gap-3">
-                {[Facebook, Twitter, Linkedin, Instagram].map(
-                  (Icon, index) => (
-                    <a
-                      key={index}
-                      href="#"
-                      className="w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 flex items-center justify-center transition-all hover:scale-110 border border-white/10"
-                    >
-                      <Icon size={18} className="text-white/70" />
-                    </a>
-                  )
-                )}
+                {[
+                  { Icon: Facebook, label: "Facebook", href: "https://www.facebook.com/moloyalapp" },
+                  { Icon: Twitter, label: "X (Twitter)", href: "https://x.com/moloyalapp" },
+                  { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/moloyal_app" },
+                  { Icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/moloyal-avantesoft" },
+                ].map(({ Icon, label, href }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    aria-label={label}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 flex items-center justify-center transition-all hover:scale-110 border border-white/10"
+                  >
+                    <Icon size={18} className="text-white/70" />
+                  </a>
+                ))}
               </div>
             </div>
 
@@ -152,10 +158,10 @@ export function Footer() {
                   <div>
                     <div className="text-sm text-white/50 mb-1">Email</div>
                     <a
-                      href="mailto:support@mosave.ng"
+                      href="mailto:care@moloyal.com"
                       className="hover:text-white"
                     >
-                      support@mosave.ng
+                      care@moloyal.com
                     </a>
                   </div>
                 </li>
@@ -164,7 +170,8 @@ export function Footer() {
                   <Phone size={20} className="mt-1" />
                   <div>
                     <div className="text-sm text-white/50 mb-1">Phone</div>
-                    <span>+234 XXX XXX XXXX</span>
+                    <a href="tel:+2348188775534" className="block hover:text-white">+234 818 877 5534</a>
+                    <a href="tel:+2348165650243" className="block hover:text-white">+234 816 565 0243</a>
                   </div>
                 </li>
 

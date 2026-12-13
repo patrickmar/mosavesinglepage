@@ -19,7 +19,7 @@ const termsPoints = [
   {
     icon: AlertCircle,
     title: 'Fees and Payments',
-    content: 'Basic MoSave services are free. Premium features for cooperatives and organizations may incur fees, which will be clearly communicated. All payments are processed securely, and transaction fees (if any) will be disclosed before confirmation.'
+    content: 'Any fees that apply to MoSave services will be clearly communicated. All payments are processed securely, and transaction fees (if any) will be disclosed before confirmation.'
   },
   {
     icon: XCircle,
@@ -140,7 +140,7 @@ export function Terms() {
             If you have any questions about these terms, please reach out to our legal team.
           </p>
           <a
-            href="mailto:legal@mosave.ng"
+            href="mailto:care@moloyal.com"
             className="inline-flex items-center px-6 py-3 rounded-lg text-white transition-all hover:scale-105 shadow-md font-medium"
             style={{ 
               background: '#230871'

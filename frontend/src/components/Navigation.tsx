@@ -79,20 +79,13 @@ export function Navigation() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center space-x-4">
             <Link
-              href="/login"
-              className="px-5 py-2.5 rounded-lg hover:bg-purple-50 font-medium"
-            >
-              Login
-            </Link>
-
-            <Link
-              href="/register"
+              href="/waitlist"
               className="px-6 py-2.5 rounded-lg text-white font-medium shadow-md"
               style={{
                 backgroundColor: "#230871",
               }}
             >
-              Register
+              Join Waitlist
             </Link>
           </div>
 
@@ -121,18 +114,11 @@ export function Navigation() {
 
               <div className="flex flex-col space-y-2 px-4 pt-4 border-t">
                 <Link
-                  href="/login"
-                  className="px-4 py-2 rounded-lg text-center font-medium border"
-                >
-                  Login
-                </Link>
-
-                <Link
-                  href="/register"
+                  href="/waitlist"
                   className="px-4 py-2 rounded-lg text-white text-center font-medium"
                   style={{ backgroundColor: "#230871" }}
                 >
-                  Register
+                  Join Waitlist
                 </Link>
               </div>
             </div>
