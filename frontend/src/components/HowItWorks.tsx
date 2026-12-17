@@ -5,7 +5,7 @@ const steps = [
     number: 1,
     icon: UserPlus,
     title: 'Register',
-    description: 'Create your MoSave account in minutes.',
+    description: 'A MoSave agent registers you in person.',
     color: 'var(--mosave-purple)'
   },
   {
@@ -174,10 +174,10 @@ export function HowItWorks() {
               Ready to Start Your Savings Journey?
             </h3>
             <p className="text-white/90 mb-6 text-lg">
-              Join thousands of Nigerians saving smarter with MoSave
+              Be first to hear when the MoSave customer app is ready
             </p>
             <a
-              href="/register"
+              href="/waitlist"
               className="inline-flex items-center gap-2 px-8 py-4 bg-white rounded-xl transition-all hover:scale-105 shadow-lg font-medium"
               style={{ color: 'var(--mosave-purple)' }}
             >

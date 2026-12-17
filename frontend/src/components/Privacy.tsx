@@ -14,7 +14,7 @@ const privacyPoints = [
   {
     icon: Shield,
     title: 'Data Security',
-    content: 'We implement industry-standard security measures including 256-bit encryption, secure servers, regular security audits, and access controls to protect your personal and financial information from unauthorized access.'
+    content: 'We implement industry-standard security measures including encryption, secure servers, and access controls to protect your personal and financial information from unauthorized access.'
   },
   {
     icon: Eye,
@@ -116,7 +116,7 @@ export function Privacy() {
             If you have any questions or concerns about our privacy practices, please contact us.
           </p>
           <a
-            href="mailto:privacy@mosave.ng"
+            href="mailto:care@moloyal.com"
             className="inline-flex items-center px-6 py-3 bg-white rounded-lg transition-all hover:scale-105 shadow-lg font-medium"
             style={{ color: '#230871' }}
           >

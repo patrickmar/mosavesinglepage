@@ -1,25 +1,20 @@
-import { HelpCircle, Mail, MessageCircle, Book, Phone, Clock } from 'lucide-react';
+import { HelpCircle, Mail, Book, Phone, Clock } from 'lucide-react';
 
 const helpResources = [
   {
     icon: Book,
-    title: 'Documentation',
-    description: 'Comprehensive guides and tutorials to help you get started with MoSave.',
-    action: 'Browse Docs',
+    title: 'FAQs',
+    description: 'Answers to common questions to help you get started with MoSave.',
+    action: 'Read FAQs',
+    href: '/faq',
     color: 'var(--mosave-purple)'
-  },
-  {
-    icon: MessageCircle,
-    title: 'Live Chat',
-    description: 'Chat with our support team in real-time for immediate assistance.',
-    action: 'Start Chat',
-    color: 'var(--mosave-cyan)'
   },
   {
     icon: Mail,
     title: 'Email Support',
     description: 'Send us an email and we\'ll get back to you within 24 hours.',
     action: 'Send Email',
+    href: 'mailto:care@moloyal.com',
     color: 'var(--mosave-indigo)'
   },
   {
@@ -27,6 +22,7 @@ const helpResources = [
     title: 'Phone Support',
     description: 'Speak directly with our support team during business hours.',
     action: 'Call Us',
+    href: 'tel:+2348188775534',
     color: 'var(--mosave-red)'
   }
 ];
@@ -60,7 +56,7 @@ export function HelpCenter() {
         </div>
 
         {/* Help Resources Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           {helpResources.map((resource, index) => {
             const Icon = resource.icon;
             return (
@@ -82,12 +78,13 @@ export function HelpCenter() {
                 <p className="text-sm mb-4 leading-relaxed" style={{ color: 'var(--mosave-neutral-700)' }}>
                   {resource.description}
                 </p>
-                <button 
+                <a
+                  href={resource.href}
                   className="text-sm font-medium hover:underline"
                   style={{ color: resource.color }}
                 >
                   {resource.action} →
-                </button>
+                </a>
               </div>
             );
           })}

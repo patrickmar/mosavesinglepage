@@ -3,8 +3,8 @@ import { Shield, Lock, CheckCircle, Eye, Database, ShieldCheck } from 'lucide-re
 const securityFeatures = [
   {
     icon: Lock,
-    title: '256-Bit Encryption',
-    description: 'Bank-grade encryption protects all your data and transactions.',
+    title: 'Data Encryption',
+    description: 'Encryption protects your data and transactions.',
     color: 'var(--mosave-purple)'
   },
   {
@@ -138,46 +138,11 @@ export function Security() {
           })}
         </div>
 
-        {/* Trust Badges */}
-        <div 
-          className="max-w-4xl mx-auto p-8 rounded-2xl"
-          style={{ 
-            background: '#230871'
-          }}
-        >
-          <div className="text-center mb-8">
-            <h3 className="text-2xl font-semibold text-white mb-3">
-              Trusted by Thousands Across Nigeria
-            </h3>
-            <p className="text-white/90 text-lg">
-              Join the community of savers who trust MoSave with their financial future
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {[
-              { icon: Shield, label: 'Secure Platform', value: '100%' },
-              { icon: CheckCircle, label: 'Uptime', value: '99.9%' },
-              { icon: Lock, label: 'Encrypted', value: '256-bit' },
-              { icon: Eye, label: 'Transparent', value: 'Always' }
-            ].map((badge, index) => {
-              const Icon = badge.icon;
-              return (
-                <div key={index} className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6">
-                  <Icon size={32} className="text-white mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white mb-1">{badge.value}</div>
-                  <div className="text-sm text-white/80">{badge.label}</div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
         {/* Additional Trust Message */}
         <div className="text-center mt-12">
           <p className="text-lg" style={{ color: '#230871' }}>
             Have questions about our security?{' '}
-            <a href="/login" className="font-semibold hover:underline" style={{ color: 'var(--mosave-purple)' }}>
+            <a href="mailto:care@moloyal.com" className="font-semibold hover:underline" style={{ color: 'var(--mosave-purple)' }}>
               Contact our support team
             </a>
           </p>

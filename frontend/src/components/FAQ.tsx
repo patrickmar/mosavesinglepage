@@ -10,12 +10,12 @@ const faqs = [
     answer: 'MoSave is a digital savings and cooperative management platform designed to help individuals and groups save better, manage contributions transparently, and build financial discipline with ease. Whether you\'re saving alone or managing a cooperative society, MoSave gives you the tools you need.'
   },
   {
-    question: 'Is MoSave free to use?',
-    answer: 'Yes! Creating an account and joining MoSave is completely free. We offer various features at no cost, with premium features available for cooperatives and organizations that need advanced management tools.'
+    question: 'How do I register?',
+    answer: 'Contact a MoSave agent, who will register you in person. You can reach us on +234 818 877 5534 or +234 816 565 0243.'
   },
   {
     question: 'How secure is my money on MoSave?',
-    answer: 'Your security is our top priority. MoSave uses bank-level 256-bit encryption to protect all your data and transactions. We implement multiple layers of security including secure authentication, data privacy protocols, and transparent audit trails to keep your savings safe.'
+    answer: 'Your security is our top priority. MoSave uses encryption to protect all your data and transactions. We implement multiple layers of security including secure authentication, data privacy protocols, and transparent audit trails to keep your savings safe.'
   },
   {
     question: 'Can I use MoSave for my savings group (ajo, esusu, adashi)?',
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: 'How do I get support if I have issues?',
-    answer: 'We offer multiple support channels including live chat, email support (support@mosave.ng), phone support, and comprehensive documentation. Our support team is available during business hours to assist you with any questions or concerns.'
+    answer: 'You can reach us by email (care@moloyal.com) or phone (+234 818 877 5534 or +234 816 565 0243). Our support team is available during business hours to assist you with any questions or concerns.'
   }
 ];
 

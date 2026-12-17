@@ -131,14 +131,14 @@ export function Features() {
             Ready to experience these features?
           </p>
           <a
-            href="/register"
+            href="/waitlist"
             className="inline-flex items-center px-8 py-4 rounded-xl text-white transition-all hover:scale-105 shadow-lg font-medium"
             style={{ 
               background: '#230871',
               boxShadow: '0 10px 25px -5px rgba(91, 33, 182, 0.4)'
             }}
           >
-            Get Started for Free
+            Join the App Waitlist
           </a>
         </div>
       </div>

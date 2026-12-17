@@ -1,4 +1,4 @@
-import { Target, Heart, Zap } from 'lucide-react';
+import { Target, Heart } from 'lucide-react';
 import { ImageWithFallback } from '@/src/components/figma/ImageWithFallback';
 
 export function About() {
@@ -73,25 +73,6 @@ export function About() {
               />
               {/* Overlay gradient */}
               <div className="absolute inset-0 bg-linear-to-t from-purple-900/20 to-transparent"></div>
-            </div>
-
-            {/* Floating stats card */}
-            <div 
-              className="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-6 max-w-xs"
-              style={{ boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)' }}
-            >
-              <div className="flex items-center gap-4 mb-3">
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center" style={{ backgroundColor: 'rgba(6, 182, 212, 0.1)' }}>
-                  <Zap size={24} style={{ color: 'var(--mosave-cyan)' }} />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold" style={{ color: '#230871' }}>10,000+</div>
-                  <div className="text-sm" style={{ color: 'var(--mosave-neutral-600)' }}>Active Savers</div>
-                </div>
-              </div>
-              <p className="text-sm" style={{ color: 'var(--mosave-neutral-700)' }}>
-                Join thousands building their financial future together
-              </p>
             </div>
           </div>
         </div>

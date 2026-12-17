@@ -1,8 +1,7 @@
 import { ArrowRight } from 'lucide-react';
 // import { ImageWithFallback } from '@/src/components/figma/ImageWithFallback';
 import Image from "next/image";
-import { Shield, Lock, Users, CheckCircle } from 'lucide-react';
-import logoImage from "@/public/mosavebg.png";
+import agentPhoto from "@/public/agent-registration.jpg";
 
 export function Hero() {
   return (
@@ -24,18 +23,6 @@ export function Hero() {
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Trust badges */}
         <div className="flex flex-wrap justify-center gap-6 mb-8">
-          <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30">
-            <Shield size={16} className="text-white" />
-            <span className="text-white text-sm">Bank-Level Security</span>
-          </div>
-          <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30">
-            <Lock size={16} className="text-white" />
-            <span className="text-white text-sm">256-bit Encrypted</span>
-          </div>
-          <div className="flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30">
-            <Users size={16} className="text-white" />
-            <span className="text-white text-sm">10,000+ Users</span>
-          </div>
         </div>
 
         <div className="text-center max-w-4xl mx-auto">
@@ -68,111 +55,59 @@ export function Hero() {
           {/* Premium CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <a
-              href="/register"
+              href="/waitlist"
               className="group w-full sm:w-auto px-10 py-5 rounded-xl text-lg transition-all hover:scale-105 flex items-center justify-center gap-3 shadow-2xl relative overflow-hidden"
               style={{
                 backgroundColor: 'white',
                 color: 'var(--mosave-purple)'
               }}
             >
-              <span className="relative z-10 font-semibold">Create Free Account</span>
+              <span className="relative z-10 font-semibold">Join the App Waitlist</span>
               <ArrowRight size={20} className="relative z-10 group-hover:translate-x-1 transition-transform" />
             </a>
+          </div>
+        </div>
+
+        {/* Registration with an agent */}
+        <div className="mt-16 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 rounded-2xl overflow-hidden bg-white shadow-2xl">
+          <div className="relative aspect-square md:aspect-auto md:min-h-[480px]">
+            <Image
+              src={agentPhoto}
+              alt="A MoLoyal agent registering a customer in person"
+              fill
+              sizes="(min-width: 768px) 512px, 100vw"
+              className="object-cover"
+              priority
+            />
+          </div>
+          <div className="p-8 sm:p-10">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-8" style={{ color: '#230871' }}>
+              Start saving in three steps
+            </h2>
+            <ol className="space-y-6 mb-8">
+              {[
+                ['Meet an agent', 'A MoSave agent near you'],
+                ['Get registered', 'In person, by your agent'],
+                ['Start saving', 'Alone or with your group'],
+              ].map(([title, text], index) => (
+                <li key={title} className="flex gap-4">
+                  <span className="shrink-0 w-10 h-10 rounded-full flex items-center justify-center font-bold" style={{ backgroundColor: '#F5C518', color: '#230871' }}>
+                    {index + 1}
+                  </span>
+                  <div>
+                    <div className="font-semibold text-lg" style={{ color: '#230871' }}>{title}</div>
+                    <div className="text-gray-600">{text}</div>
+                  </div>
+                </li>
+              ))}
+            </ol>
             <a
-              href="/login"
-              className="group w-full sm:w-auto px-10 py-5 rounded-xl text-lg transition-all hover:bg-white/10 flex items-center justify-center gap-3 backdrop-blur-sm"
-              style={{
-                color: 'white',
-                border: '2px solid rgba(255, 255, 255, 0.5)',
-                backgroundColor: 'rgba(255, 255, 255, 0.1)'
-              }}
+              href="tel:+2348188775534"
+              className="block text-center rounded-full px-6 py-4 font-semibold text-white"
+              style={{ backgroundColor: '#230871' }}
             >
-              <span>Login to MoSave</span>
-              <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+              Contact a MoSave agent to register
             </a>
-          </div>
-
-          {/* Trust indicators */}
-          <div className="flex flex-wrap justify-center items-center gap-8 text-white/80 text-sm">
-            <div className="flex items-center gap-2">
-              <CheckCircle size={20} style={{ color: 'var(--mosave-cyan)' }} />
-              <span>No hidden fees</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <CheckCircle size={20} style={{ color: 'var(--mosave-cyan)' }} />
-              <span>Free to join</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <CheckCircle size={20} style={{ color: 'var(--mosave-cyan)' }} />
-              <span>24/7 Support</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Premium Hero Visual - Dashboard Preview */}
-        <div className="mt-16 max-w-6xl mx-auto">
-          <div className="relative">
-            {/* Floating card effect */}
-            <div className="absolute -inset-4 bg-linear-to-r from-cyan-500/20 via-purple-500/20 to-red-500/20 rounded-3xl blur-2xl"></div>
-
-            <div
-              className="relative rounded-2xl shadow-2xl overflow-hidden bg-white transform hover:scale-[1.02] transition-transform duration-300"
-              style={{
-                boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.5)'
-              }}
-            >
-              <Image
-                src={logoImage}
-                alt="MoSave Platform Dashboard - Secure Digital Savings Management"
-                className="w-full h-auto"
-              />
-            </div>
-
-            {/* Floating feature badges */}
-            <div className="hidden lg:block absolute -left-8 top-1/4 bg-white rounded-2xl shadow-xl p-4 animate-float">
-              <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center" style={{ backgroundColor: 'rgba(91, 33, 182, 0.1)' }}>
-                  <Shield size={24} style={{ color: 'var(--mosave-purple)' }} />
-                </div>
-                <div>
-                  <div className="text-sm font-semibold" style={{ color: 'var(--mosave-neutral-900)' }}>Secure Savings</div>
-                  <div className="text-xs" style={{ color: 'var(--mosave-neutral-600)' }}>Protected 24/7</div>
-                </div>
-              </div>
-            </div>
-
-            <div className="hidden lg:block absolute -right-8 top-2/3 bg-white rounded-2xl shadow-xl p-4 animate-float" style={{ animationDelay: '1s' }}>
-              <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center" style={{ backgroundColor: 'rgba(6, 182, 212, 0.1)' }}>
-                  <Users size={24} style={{ color: 'var(--mosave-cyan)' }} />
-                </div>
-                <div>
-                  <div className="text-sm font-semibold" style={{ color: 'var(--mosave-neutral-900)' }}>Group Savings</div>
-                  <div className="text-xs" style={{ color: 'var(--mosave-neutral-600)' }}>Build together</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Social proof section */}
-        <div className="mt-16 text-center">
-          <p className="text-white/70 text-sm mb-6">Trusted by savings groups and cooperatives across Africa</p>
-          <div className="flex flex-col sm:flex-row justify-center items-center gap-8 text-white">
-            <div>
-              <div className="text-3xl font-bold">10,000+</div>
-              <div className="text-white/70 text-sm">Active Users</div>
-            </div>
-            <div className="hidden sm:block w-px h-12 bg-white/30"></div>
-            <div>
-              <div className="text-3xl font-bold">500+</div>
-              <div className="text-white/70 text-sm">Cooperatives</div>
-            </div>
-            <div className="hidden sm:block w-px h-12 bg-white/30"></div>
-            <div>
-              <div className="text-3xl font-bold">₦2M+</div>
-              <div className="text-white/70 text-sm">Saved Monthly</div>
-            </div>
           </div>
         </div>
       </div>
